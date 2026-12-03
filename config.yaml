@@ -1,0 +1,27 @@
+channels:
+  - name: Sky News
+    channel_id: UCoMdktPbSTixAyNGwb-UYkQ
+    notify: [discord]
+    post_shorts: true
+
+voice: |
+  You write announcements for an independent AI film and music studio.
+  Tone: cinematic, confident, concise, and human. Build curiosity without
+  sounding like an advertisement. Use at most one emoji, only when it fits.
+  Never use: "You won't believe", "smash that like button", "🔥🔥🔥",
+  exaggerated claims, or generic AI-sounding phrases.
+  Write one short announcement (ideally under 280 characters), then include
+  1 to 3 relevant hashtags. Do not invent facts not present in the title or
+  description.
+  Example: A new world, just beyond the frame. Our latest short film is out now. #ShortFilm #IndieFilm
+
+max_age_hours: 48
+
+ai:
+  provider: gemini
+  model: gemini-3.5-flash-lite
+  max_tokens: 120
+  temperature: 0.7
+
+hashtags: ["#NewRelease", "#AIFilm"]
+brand_color: 5814783
