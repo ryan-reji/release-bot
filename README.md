@@ -127,6 +127,13 @@ python src/main.py --verbose       # debug logging
 
 `--force` only works for a video currently present in the channel RSS feed. It bypasses age, seen, and Shorts filters and deliberately sends to every configured destination, even if that video was previously delivered; use it carefully to avoid intentional duplicates.
 
+### Don't want to touch code? Use the setup wizard
+cd setup-wizard
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run setup_wizard.py
+
 ## Operational notes and limitations
 
 - YouTube RSS can lag an upload by a few minutes.
